@@ -1,5 +1,8 @@
-[Welcome to the note-scanner wiki!
-](https://github.com/aibolem/note-scanner/wiki/)
+[Welcome to the note-scanner wiki!](https://github.com/aibolem/note-scanner/wiki/)
+
+# to get noter:  [8notes.com](https://www.8notes.com/scores/9765.asp)
+
+# Test Notes to Scan:  https://github.com/aibolem/note-scanner/tree/master/img
 
 https://aibolem.github.io/note-scanner/js/scanneri.js
 
